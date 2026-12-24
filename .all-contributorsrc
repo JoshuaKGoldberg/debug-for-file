@@ -36,7 +36,8 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/82451257?v=4",
       "profile": "https://www.2ou.me",
       "contributions": [
-        "bug"
+        "bug",
+        "code"
       ]
     },
     {
@@ -45,7 +46,8 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/472500?v=4",
       "profile": "https://github.com/beeequeue",
       "contributions": [
-        "code"
+        "code",
+        "bug"
       ]
     }
   ],
