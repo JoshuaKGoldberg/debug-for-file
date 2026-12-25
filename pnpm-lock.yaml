@@ -217,8 +217,8 @@ importers:
         specifier: 0.10.0
         version: 0.10.0
       create-typescript-app:
-        specifier: 2.91.1
-        version: 2.91.1(bingo-systems@0.10.2)(typescript@5.9.3)
+        specifier: 2.94.2
+        version: 2.94.2(bingo-systems@0.10.2)(typescript@5.9.3)
       cspell:
         specifier: 10.7.0
         version: 10.7.0
@@ -256,8 +256,8 @@ importers:
         specifier: 2.7.0
         version: 2.7.0
       knip:
-        specifier: 6.57.0
-        version: 6.57.0(@clack/prompts@1.9.0)
+        specifier: 6.58.0
+        version: 6.58.0
       prettier:
         specifier: 3.10.0
         version: 3.10.0
@@ -2086,8 +2086,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  create-typescript-app@2.91.1:
-    resolution: {integrity: sha512-6OewYDoaG28ihfuFX+gxhDJDLbwj7vH9HRoHLDeAUAWSpMy8TQh/KaDSoRBx/GqcC0BM7dXU/cZu86Shpjys+w==}
+  create-typescript-app@2.94.2:
+    resolution: {integrity: sha512-ZvwKkJCX0p6VpJrcTyAtiy+/ijnL586U5QQ/n8VnuGjlIqQ7IKSvOZdKu1WdnCr2LXRSOuhxyUkO/kMTaCGyKQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -2538,8 +2538,8 @@ packages:
     resolution: {integrity: sha512-wzsgA6WOq+09wrU1tsJ09udeR/YZRaeArL9e1wPbFg3GG2yDnC2ldKpxs4xunpFF9DgqCqOIra3bc1HWrJ37Ww==}
     engines: {node: '>=0.4.x'}
 
-  formatly@0.12.3:
-    resolution: {integrity: sha512-jGtjZLVw6OXvfwqxrxYBc+x+CxmOcMT/KjZagmkrYCQTEtQxJPablRqZPFSNq75drNsHsadjb1djIsE9KE705w==}
+  formatly@0.14.1:
+    resolution: {integrity: sha512-4JWAuOhSHsXsmi+GSDjXmCzefEdX7uW2VwIcbREqalZYeVeOSwoE+ZkTyWzXHQnFdUt6muOlcrrRhUCUYeaCXA==}
     engines: {node: ^20.12.0 || >=22}
     hasBin: true
 
@@ -2567,9 +2567,6 @@ packages:
   get-stream@9.0.1:
     resolution: {integrity: sha512-kVCxPF3vQM/N0B1PmoqVUqgHP+EeVjmZSQn+1oCRPxd2P21P2F19lIgbR3HBosbB1PUhOAoctJnfEn2GbN2eZA==}
     engines: {node: '>=18'}
-
-  get-tsconfig@4.14.7:
-    resolution: {integrity: sha512-uT5DTS9DxGH3MRSl+tqgUAeHHOG9eiJQQS6U3fWoP3W2o3qeo8EZTGXVy97+/0RGZTykasxCr2coaVs/vGsujA==}
 
   get-tsconfig@4.14.8:
     resolution: {integrity: sha512-aqQA2jGYL4N1yJe7hVWK/XqClvOfnRf5xfUU/cvML3TSVv57LBHrpJmFjnH/6WjNYY8K94nwD51VdtpSmIAfLg==}
@@ -2601,8 +2598,8 @@ packages:
   git-url-parse@17.0.0:
     resolution: {integrity: sha512-S14YxdqBBTngZy0tQUMYqncr+l+OE3Y48KTvXHaxjB4Pha2FtH4Z5Aux/QeoWTqm4zj9JX6Qn46R4eZiLB+McA==}
 
-  github-default-labels@0.1.2:
-    resolution: {integrity: sha512-mJb8iTYEAhkxB/Czv8d2OwxNn38p72ZZEkyfIJKc01SBMx0P8AymmkPr+ZTWtRUKdOVkZzV65377eTgxkSwrQA==}
+  github-default-labels@0.2.0:
+    resolution: {integrity: sha512-N9gotA0zYTjaQzDvssTAAopMgm3mSnekQNorr539Z85V/gE5HLBod9eErM9WNEn+R2aEDjvsH1DQmp2Z/xqtew==}
     engines: {node: '>=18.12.0'}
 
   github-slugger@2.0.0:
@@ -2890,8 +2887,8 @@ packages:
   keyv@5.6.0:
     resolution: {integrity: sha512-CYDD3SOtsHtyXeEORYRx2qBtpDJFjRTGXUtmNEMGyzYOKj1TE3tycdlho7kA1Ufx9OYWZzg52QFBGALTirzDSw==}
 
-  knip@6.57.0:
-    resolution: {integrity: sha512-F/cqjUy10RKqdWN241Qx4CGNmifNr+Evk7NKp9fO8dLfTOjVqjfkpzZdzMdvkObHD+wtc1kvjP/HXCT6WLzXog==}
+  knip@6.58.0:
+    resolution: {integrity: sha512-8nsR2coSp3AS4uFclRFVX5DOAS3Fi9SFhPUj3ztW2M+xKzfVP7xXqx9drWlcOFj9hLACQt6rhVtmcjCiiGIHpg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -3416,15 +3413,6 @@ packages:
 
   parse-path@7.1.2:
     resolution: {integrity: sha512-h+A18FpPFOuix3Ep9xWZc5EekoVVlXgV9jh49DsyooTw8ZXwDtbIBqQKM8CHpxnaFtwkO+HZ63J+Z2DTfCpmBg==}
-
-  parse-standard-args@0.3.0:
-    resolution: {integrity: sha512-SH663jox6V7vxSZgroZJw9DgvSbcNHWOnjHjgvsPyj0/+OIbFraNJyDQbA+ATaAUIi0OGAmV27bIGUgcAEM41g==}
-    engines: {node: '>=18.7.0'}
-    peerDependencies:
-      '@clack/prompts': '>=0.11'
-    peerDependenciesMeta:
-      '@clack/prompts':
-        optional: true
 
   parse-standard-args@0.6.0:
     resolution: {integrity: sha512-2fFKoQGwUKj78wdv8hIR3xGXVMqDW6hwdLts7rZXn5dcpmFu1VAYAqDYOYutcDyRR6EFhFWk51UpZJ1PiO6U/A==}
@@ -5880,7 +5868,7 @@ snapshots:
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.6
 
-  create-typescript-app@2.91.1(bingo-systems@0.10.2)(typescript@5.9.3):
+  create-typescript-app@2.94.2(bingo-systems@0.10.2)(typescript@5.9.3):
     dependencies:
       '@prettier/sync': 0.6.1(prettier@3.10.0)
       '@typescript-eslint/typescript-estree': 8.77.0(typescript@5.9.3)
@@ -5892,7 +5880,7 @@ snapshots:
       cspell-populate-words: 0.4.0
       execa: 10.2.1
       git-url-parse: 17.0.0
-      github-default-labels: 0.1.2
+      github-default-labels: 0.2.0
       html-to-text: 10.0.1
       image-size: 2.4.0
       input-from-file: 0.10.0(bingo@0.18.2)
@@ -6467,15 +6455,13 @@ snapshots:
 
   format@0.2.2: {}
 
-  formatly@0.12.3(@clack/prompts@1.9.0):
+  formatly@0.14.1:
     dependencies:
       fd-package-json: 2.0.0
       package-manager-detector: 1.10.0
-      parse-standard-args: 0.3.0(@clack/prompts@1.9.0)
+      parse-standard-args: 0.6.0
       tinyexec: 1.6.0
       zod: 4.6.7
-    transitivePeerDependencies:
-      - '@clack/prompts'
 
   fsevents@2.3.3:
     optional: true
@@ -6494,10 +6480,6 @@ snapshots:
     dependencies:
       '@sec-ant/readable-stream': 0.4.1
       is-stream: 4.0.1
-
-  get-tsconfig@4.14.7:
-    dependencies:
-      resolve-pkg-maps: 1.0.0
 
   get-tsconfig@4.14.8:
     dependencies:
@@ -6537,7 +6519,7 @@ snapshots:
     dependencies:
       git-up: 9.0.0
 
-  github-default-labels@0.1.2: {}
+  github-default-labels@0.2.0: {}
 
   github-slugger@2.0.0: {}
 
@@ -6775,10 +6757,10 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  knip@6.57.0(@clack/prompts@1.9.0):
+  knip@6.58.0:
     dependencies:
-      formatly: 0.12.3(@clack/prompts@1.9.0)
-      get-tsconfig: 4.14.7
+      formatly: 0.14.1
+      get-tsconfig: 4.14.8
       globster: 1.0.2
       jiti: 2.7.0
       oxc-parser: 0.162.0
@@ -6788,8 +6770,6 @@ snapshots:
       strip-json-comments: 5.0.3
       unbash: 6.0.6
       yaml: 2.9.1
-    transitivePeerDependencies:
-      - '@clack/prompts'
 
   ky@1.14.3: {}
 
@@ -7540,12 +7520,6 @@ snapshots:
   parse-path@7.1.2:
     dependencies:
       protocols: 2.0.3
-
-  parse-standard-args@0.3.0(@clack/prompts@1.9.0):
-    dependencies:
-      '@standard-schema/spec': 1.1.0
-    optionalDependencies:
-      '@clack/prompts': 1.9.0
 
   parse-standard-args@0.6.0:
     dependencies:
